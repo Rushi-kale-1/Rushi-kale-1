@@ -1,16 +1,29 @@
-# About Me
+# Hi, I'm Rushikesh Kale 👋
 
-Hello! I'm Rushikesh Kale, a Full Stack Developer, with a passion for Frontend Development. I specialize in MERN Stack with PHP, MySql, and I enjoy exploring Web development
-## Skills
+**Computer Engineer · Full-stack Developer · AI Application Development**
 
-- **Programming Languages**: C++, Python, Javascript, Php.
-- **Technologies**: Html, Css, Javascript, TailwindCss, MaterialUI, React, Bootstrap, Node.js, Express.js, Mongodb, MySql, Postman, Atlas Mongod, Docker,K8.
+I build web applications, backend services, and practical tools. My recent projects explore retrieval-augmented generation (RAG), document ingestion, and data-driven desktop applications.
 
-<p align="center">
-  <img width="400" height="200" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Rushi-kale-1&size_weight=0.15&count_weight=0.5&layout=compact&theme=vision-friendly-dark">
-</p>
+## Featured projects
 
+| Project | What it does | Technologies |
+| --- | --- | --- |
+| [RAG Agent](https://github.com/Rushi-kale-1/rag-agent-monorepo) | Document ingestion and retrieval-powered chat with a usage dashboard. | Next.js, Python, Qdrant, Redis |
+| [Stock Scanner](https://github.com/Rushi-kale-1/Stock-Scanner) | NSE stock screening with terminal and desktop interfaces, interactive charts, and research tracking. | Python, PySide6 |
+| [Collaborative Document Editor](https://github.com/Rushi-kale-1/Colloborative-document-editor) | Document collaboration application. | TypeScript |
+| [Course Selling Application](https://github.com/Rushi-kale-1/Course-Selling-Application) | Course marketplace with user and administrator workflows. | JavaScript |
+| [Healthcare Application](https://github.com/Rushi-kale-1/HealthCare-Project) | Full-stack healthcare web application. | React, Node.js, Express, MongoDB |
 
-<p align="center">
- <img width="1000" src="github-snake.svg" alt="snake"/>
-</p>
+## Technical skills
+
+| Area | Technologies |
+| --- | --- |
+| Languages | Python, TypeScript, JavaScript, C++, PHP |
+| Frontend | React, Next.js, HTML, CSS, Tailwind CSS, Material UI, Bootstrap |
+| Backend | Node.js, Express.js, Python APIs |
+| Data | MongoDB, MySQL, Redis, Qdrant |
+| Tools & infrastructure | Git, Docker, Kubernetes, Postman |
+
+## Connect
+
+[LinkedIn](https://linkedin.com/in/kalerushikeshsudam/) · [Stack Overflow](https://stackoverflow.com/users/23013647/karti) · [Blog](https://reviemate.blogspot.com/)
